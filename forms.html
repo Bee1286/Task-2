@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <form action="https://formsubmit.co/your@email.com" method="POST">
+    <fieldset>
+      <legend>Personal Information:</legend>
+    <div>
+      <label for="name">Name:</label>
+      <input type="text" name="name" id="name" required>
+    </div> 
+    <br>
+    <div>
+      <label for="birthday">Birthday:</label>
+      <input type="date" name="date" id="date" required>
+    </div>
+    <br>
+     <div>
+      <label for="tel">Phone Number:</label>
+      <input type="tel" name="tel" id="tel" required minlength="10" maxlength="11">
+    </div>
+    <br>
+    </fieldset>
+    <br>
+    <fieldset>
+      <legend>Sign Up Info:</legend>
+       <div>
+      <label for="email">Email:</label>
+    <input type="email" name="email" id="email" required>
+    </div>
+    <br>
+     <div>
+      <label for="password">Password:</label>
+      <input type="password" name="password" id="password" required>
+    </div>
+    <br>
+    <div><label for="remind">Remember Me</label>
+    <input type="checkbox" name="remind" id="remind">
+  </div>
+    
+    </fieldset>
+    <br>
+    <fieldset>
+      <legend>Terms and Conditions</legend>
+      <p>Do you wish to subscribe to our monthly journal?</p>
+      <div>
+        <input type="radio" name="yes" id="yes">
+        <label for="yes">Yes</label>
+        <input type="radio" name="no" id="no">
+        <label for="no">No</label>
+      </div>
+
+    </fieldset>
+    <br>
+    <input type="submit">
+    <input type="reset">
+  </form>
+</body>
+</html>
